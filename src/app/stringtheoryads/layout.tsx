@@ -1,27 +1,33 @@
 import type { Metadata, Viewport } from "next";
+import { SITES } from "@/types/site";
 
-const siteUrl = "https://stringtheoryads.in";
-const description =
-  "String Theory Ads is a local-first, context-aware digital out-of-home advertising product in development at Rarestar Studio.";
+const { baseUrl: siteUrl, tagline: description } = SITES.stringtheoryads;
+const title = "String Theory Ads | Indoor advertising pilot in Bengaluru";
+const shareImage = {
+  url: "/brand/string-theory-pilot.jpg",
+  width: 1200,
+  height: 630,
+  alt: "String Theory Ads café placement concept for the Bengaluru pilot."
+};
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "String Theory Ads | Local attention, in context",
+  title,
   description,
   openGraph: {
     type: "website",
     url: siteUrl,
-    title: "String Theory Ads | Local attention, in context",
+    title,
     description,
     siteName: "String Theory Ads",
     locale: "en_IN",
-    images: [{ url: "/brand/string-theory-ads-wordmark.png", alt: "String Theory Ads" }]
+    images: [shareImage]
   },
   twitter: {
     card: "summary_large_image",
-    title: "String Theory Ads | Local attention, in context",
+    title,
     description,
-    images: ["/brand/string-theory-ads-wordmark.png"]
+    images: [shareImage]
   },
   alternates: { canonical: siteUrl },
   manifest: "/manifest.webmanifest",

@@ -1,15 +1,19 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
+import { SITES } from "@/types/site";
 
-const description = "Rarestar Studio is a Bengaluru venture building String Theory Ads, a local-first indoor advertising product.";
+const { baseUrl, tagline: description, themeColor } = SITES.studio;
+const title = "Rarestar Studio | Building String Theory Ads in Bengaluru";
+
+export const viewport: Viewport = { themeColor };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://www.rarestar.studio"),
-  title: "Rarestar Studio | Building String Theory Ads in Bengaluru",
+  metadataBase: new URL(baseUrl),
+  title,
   description,
   openGraph: {
     type: "website",
-    url: "https://www.rarestar.studio",
-    title: "Rarestar Studio | Building String Theory Ads in Bengaluru",
+    url: baseUrl,
+    title,
     description,
     siteName: "Rarestar Studio",
     locale: "en_IN",
@@ -18,19 +22,19 @@ export const metadata: Metadata = {
         url: "/opengraph-image",
         width: 1200,
         height: 630,
-        alt: "Rarestar Studio"
+        alt: "Rarestar Studio is building String Theory Ads in Bengaluru."
       }
     ]
   },
   twitter: {
     card: "summary_large_image",
-    title: "Rarestar Studio | Building String Theory Ads in Bengaluru",
+    title,
     description,
     creator: "@rarestarstudio",
     images: ["/twitter-image"]
   },
   alternates: {
-    canonical: "https://www.rarestar.studio"
+    canonical: baseUrl
   },
   manifest: "/manifest.webmanifest",
   icons: {
@@ -43,8 +47,9 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Organization",
   "@id": "https://www.rarestar.studio#organization",
-  name: "Rarestar Creative Studio LLP",
-  url: "https://www.rarestar.studio",
+  name: "Rarestar Studio",
+  legalName: "Rarestar Creative Studio LLP",
+  url: baseUrl,
   description,
   logo: {
     "@type": "ImageObject",

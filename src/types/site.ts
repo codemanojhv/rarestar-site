@@ -24,7 +24,7 @@ export const SITES: Record<SiteKey, SiteConfig> = {
   stringtheoryads: {
     key: "stringtheoryads",
     name: "String Theory Ads",
-    tagline: "String Theory Ads is bringing ambient media to Bengaluru with a pilot for local advertising on indoor screens in cafés, shops and neighbourhood venues.",
+    tagline: "Plan indoor screen campaigns around the places and moments that make your message matter. String Theory Ads is preparing a Bengaluru ambient media pilot.",
     domain: "stringtheoryads.in",
     baseUrl: "https://stringtheoryads.in",
     themeColor: "#050030",

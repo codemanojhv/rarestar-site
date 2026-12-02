@@ -4,10 +4,10 @@ import { SITES } from "@/types/site";
 const { baseUrl: siteUrl, tagline: description } = SITES.stringtheoryads;
 const title = "String Theory Ads | Ambient media in Bengaluru";
 const shareImage = {
-  url: "/brand/string-theory-ambient.jpg",
+  url: "/brand/string-theory-moment.jpg",
   width: 1200,
   height: 630,
-  alt: "Good ads belong somewhere. String Theory Ads is preparing a Bengaluru pilot."
+  alt: "Make the moment part of your ad. The Bengaluru pilot from String Theory Ads is coming soon."
 };
 
 export const metadata: Metadata = {
